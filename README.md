@@ -9,8 +9,10 @@ sudo pacman -S install polkit-gnome
 sudo /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
 ```
 
+alternativ with: 
+
 ```sh
-alternativ with sudo /usr/libexec/polkit-gnome/polkit-gnome-authentication-agent-1 &
+sudo /usr/libexec/polkit-gnome/polkit-gnome-authentication-agent-1 &
 ```
 
 and start the flatpak etc to:
